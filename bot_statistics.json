@@ -1,0 +1,49 @@
+{
+  "total_facts": 96,
+  "topic_stats": {
+    "random": 48,
+    "animals": 17,
+    "history": 8,
+    "technology": 12,
+    "science": 11
+  },
+  "user_stats": {
+    "539609552": {
+      "total_requests": 45,
+      "topics": {
+        "random": 28,
+        "animals": 7,
+        "science": 4,
+        "technology": 2,
+        "history": 4
+      }
+    },
+    "789084480": {
+      "total_requests": 24,
+      "topics": {
+        "random": 15,
+        "animals": 5,
+        "history": 1,
+        "technology": 3
+      }
+    },
+    "1501813313": {
+      "total_requests": 9,
+      "topics": {
+        "random": 5,
+        "technology": 1,
+        "science": 1,
+        "animals": 2
+      }
+    },
+    "1238861150": {
+      "total_requests": 18,
+      "topics": {
+        "history": 3,
+        "animals": 3,
+        "technology": 6,
+        "science": 6
+      }
+    }
+  }
+}
